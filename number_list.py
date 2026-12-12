@@ -1,4 +1,6 @@
-even = [2, 4, 5, 6]
+"""Built-in functions that work on sequences: min(), max(), len() and count()."""
+
+even = [2, 4, 6, 8]
 odd = [1, 3, 5, 7, 9]
 
 print(min(even))
@@ -11,4 +13,4 @@ print(len(even))
 print(len(odd))
 
 print()
-print("mississippi".count("iss"))
+print("mississippi".count("iss"))  # 2: count() finds non-overlapping matches

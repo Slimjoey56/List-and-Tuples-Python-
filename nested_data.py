@@ -1,55 +1,19 @@
-albums = [
-    ("Welcome to my Nightmare", "Alice Cooper", 1975,
-     [
-         (1, "Welcome to my Nightmare"),
-         (2, "Devil's Food"),
-         (3, "The Black Widow"),
-         (4, "Some Folks"),
-         (5, "Only Women Bleed"),
-     ]
-     ),
-    ("Bad Company", "Bad Company", 1974,
-     [
-         (1, "Can't Get Enough"),
-         (2, "Rock Steady"),
-         (3, "Ready for Love"),
-         (4, "Don't Let Me Down"),
-         (5, "Bad Company"),
-         (6, "The Way I Choose"),
-         (7, "Movin' On"),
-         (8, "Seagull"),
-     ]
-     ),
-    ("Nightflight", "Budgie", 1981,
-     [
-         (1, "I Turned to Stone"),
-         (2, "Keeping a Rendezvous"),
-         (3, "Reaper of the Glory"),
-         (4, "She Used Me Up"),
-     ]
-     ),
-    ("More Mayhem", "Imelda May", 2011,
-     [
-         (1, "Pulling the Rug"),
-         (2, "Psycho"),
-         (3, "Mayhem"),
-         (4, "Kentish Town Waltz"),
-     ]
-     ),
-]
+"""Reading values out of nested lists and tuples, one level at a time."""
 
+from nested_data1 import SONG_TITLE, SONGS, albums
+
+# Unpack each album tuple directly in the for statement.
 for name, artist, year, songs in albums:
-    print("Album: {} Artist: {} Year: {} Songs: {}".
-          format(name, artist, year, songs))
+    print(f"Album: {name} Artist: {artist} Year: {year} Songs: {songs}")
 
 print()
 
-album = albums[2]
+album = albums[2]       # the third album (a tuple)
 print(album)
 
-songs = album[3]
+songs = album[SONGS]    # its list of songs
 print(songs)
 
-song = songs[1]
+song = songs[1]         # the second song: (track_number, title)
 print(song)
-print(song[1])
+print(song[SONG_TITLE])  # just the title

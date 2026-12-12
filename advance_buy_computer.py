@@ -1,37 +1,37 @@
-# Adding Items to a List with Append: Python By Exampl
-available_parts = ["computer",
-                   "monitor",
-                   "keyboard",
-                   "mouse",
-                   "mouse mat",
-                   "hdmi cable",
-                   "dvd drive"
-                   ]
-# valid_choices = [str(i) for i in range(len(available_parts)+1)]
-# print(valid_choices)
-valid_choices = []
-for i in range(1, len(available_parts) + 1):
-    valid_choices.append(str(i))
+"""Improved parts picker: the menu is generated from a list, and choosing an
+item that is already in the basket removes it (a toggle).
+"""
+
+available_parts = [
+    "computer",
+    "monitor",
+    "keyboard",
+    "mouse",
+    "mouse mat",
+    "hdmi cable",
+    "dvd drive",
+]
+
+# Valid inputs are the strings "1" to "n", generated so they always match the list.
+valid_choices = [str(i) for i in range(1, len(available_parts) + 1)]
+
 current_choice = "-"
 computer_parts = []
 
 while current_choice != "0":
     if current_choice in valid_choices:
-        index = int(current_choice) - 1
-        chosen_parts = available_parts[index]
-        if chosen_parts in computer_parts:
-            #its already in, so remove it
-            print("Removing {}".format(current_choice))
-            computer_parts.remove(chosen_parts)
+        chosen_part = available_parts[int(current_choice) - 1]
+        if chosen_part in computer_parts:
+            print(f"Removing {chosen_part}")
+            computer_parts.remove(chosen_part)
         else:
-            computer_parts.append(chosen_parts)
-        print("Your List now contains: {} ".format(computer_parts))
-
-
+            print(f"Adding {chosen_part}")
+            computer_parts.append(chosen_part)
+        print(f"Your list now contains: {computer_parts}")
     else:
-        print("Please add options from the list below  ")
-        for number, parts in enumerate(available_parts):
-            print("{0}:\t{1}".format(number + 1, parts))
+        print("Please add options from the list below (0 to finish):")
+        for number, part in enumerate(available_parts, start=1):
+            print(f"{number}:\t{part}")
 
     current_choice = input()
 

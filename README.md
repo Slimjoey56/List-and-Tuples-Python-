@@ -11,11 +11,12 @@
 | Creating and slicing lists | `list_intro.py`, `list_intro2.py`, `list_concatenation.py`, `number_list.py` |
 | Mutable vs immutable | `mutable.py`, `immutable.py` |
 | Adding and removing items | `buy_computer.py`, `advance_buy_computer.py`, `nospam.py`, `nospam_gen.py`, `spam.py` |
-| Safe removal while iterating | `go_backwards.py`, `go_backwards2.py`, `outliers.py`, `data_cleaning_project.py`, `testing_our_project.py` |
+| Safe removal while iterating | `go_backwards.py`, `go_backwards2.py`, `outliers.py`, `data_cleaning_project.py` (a reusable `remove_outliers` function) |
+| Testing edge cases | `testing_our_project.py`: runs `remove_outliers` against empty, all-valid, one-sided and all-invalid inputs |
 | Sorting | `sort1.py`, `sorting.py`, `sortingnames.py` (case-insensitive sort) |
 | Joining and splitting text | `joining_things.py`, `splitting_things.py`, `mini_challenge.py` |
 | Tuples and unpacking | `tuples_intro.py`, `tuples_intro2.py`, `unpacking.py`, `unpacking_tuples2.py`, `enumerate_example.py`, `enumerate_tuple_example.py` |
-| Nested data structures | `nested_data.py`, `nested_data1.py`, `nested_tuples.py`, `demo.py`, `mayhem.py` |
+| Nested data structures | `nested_data1.py` (the shared album data, with named index constants), `nested_data.py`, `nested_tuples.py`, `mayhem.py`, `demo.py` |
 | **Mini-project** | `jukebox_menu.py`: an interactive menu that browses albums and songs stored in nested lists and tuples |
 
 ## Run

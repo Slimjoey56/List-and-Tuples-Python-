@@ -1,37 +1,23 @@
-# Removing List Values Safely: Handling Ordered Data
+"""Edge-case tests for the outlier-removal routine in data_cleaning_project.py.
 
-# data = [4, 5, 104, 105, 110, 120, 130, 130, 150,
-#         160, 170, 183, 185, 187, 188, 191, 350, 360]
+Good tests try the awkward inputs as well as the normal one: an empty list,
+no outliers at all, outliers only at one end, and nothing valid.
+"""
 
-# data = [4, 5, 104, 105, 110, 120, 130, 130, 150,
-#         160, 170, 183, 185, 187, 188, 191]
-#
-# data = [104, 105, 110, 120, 130, 130, 150,
-#         160, 170, 183, 185, 187, 188, 191, 350, 360]
-data = []
-min_valid = 100
-max_valid = 200
+from data_cleaning_project import remove_outliers
 
-# process the low values in the list
-stop = 0
-for index, value in enumerate(data):
-    if value >= min_valid:
-        stop = index
-        break
-print(stop)  # for debugging
-del data[:stop]
-print(data)
+VALID = [104, 105, 110, 120, 130, 130, 150, 160, 170, 183, 185, 187, 188, 191]
 
-# process the high values in the list
-start = 0
-for index in range(len(data) - 1, -1, -1):
-    if data[index] <= max_valid:
-        # we have the index of  the last item to keep
-        #set 'start' to the position of the first
-        #item to delete , which is 1 after  the 'index'
-        start = index + 1
-        break
+test_cases = {
+    "normal data": ([4, 5] + VALID + [350, 360], VALID),
+    "empty list": ([], []),
+    "no outliers": (VALID.copy(), VALID),
+    "only low outliers": ([4, 5] + VALID, VALID),
+    "only high outliers": (VALID + [350, 360], VALID),
+    "nothing valid": ([4, 5, 350, 360], []),
+}
 
-print(start)
-del data[start:]
-print(data)
+for name, (data, expected) in test_cases.items():
+    remove_outliers(data)
+    status = "PASS" if data == expected else f"FAIL (got {data})"
+    print(f"{name:<20} {status}")

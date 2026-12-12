@@ -1,3 +1,4 @@
+"""Nested lists: checking each meal for "spam" and counting it with count()."""
 
 menu = [
     ["egg", "bacon"],
@@ -7,14 +8,13 @@ menu = [
     ["egg", "bacon", "sausage", "spam"],
     ["spam", "bacon", "bacon", "sausage", "spam"],
     ["spam", "egg", "spam", "spam", "bacon", "spam"],
-    ["spam", "sausage", "spam", "bacon", "spam", "tomato", "spam"]
+    ["spam", "sausage", "spam", "bacon", "spam", "tomato", "spam"],
 ]
 
 for meal in menu:
     if "spam" not in meal:
         print(meal)
-
         for item in meal:
             print(item)
     else:
-        print("{0} has a spam score of {1}".format(meal, meal.count("spam")))
+        print(f"{meal} has a spam score of {meal.count('spam')}")

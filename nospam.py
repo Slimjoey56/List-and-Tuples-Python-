@@ -1,3 +1,5 @@
+"""Printing each meal without its spam, leaving the data unchanged."""
+
 menu = [
     ["egg", "bacon"],
     ["egg", "sausage", "bacon"],
@@ -6,18 +8,9 @@ menu = [
     ["egg", "bacon", "sausage", "spam"],
     ["spam", "bacon", "bacon", "sausage", "spam"],
     ["spam", "egg", "spam", "spam", "bacon", "spam"],
-    ["spam", "sausage", "spam", "bacon", "spam", "tomato", "spam"]
+    ["spam", "sausage", "spam", "bacon", "spam", "tomato", "spam"],
 ]
 
-# for meal in menu:
-#     for index in range(len(meal) -1,-1,-1):
-#         if meal[index] == "spam":
-#             del meal [index]
-#
-#     print(meal)
-
 for meal in menu:
-    for item in meal:
-        if item != "spam":
-            print(item,end=" ,")
-    print()
+    # Filter while printing; nothing is deleted from the original lists.
+    print(", ".join(item for item in meal if item != "spam"))
