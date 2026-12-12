@@ -6,7 +6,6 @@
 #
 # result =  False
 # print(id(result))
-from xmlrpc.server import resolve_dotted_attribute
 
 result = "Correct"
 another_result = result

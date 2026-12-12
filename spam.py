@@ -1,4 +1,3 @@
-from xxsubtype import spamdict
 
 menu = [
     ["egg", "bacon"],

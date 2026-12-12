@@ -1,45 +1,36 @@
 # Python Lists and Tuples
 
-A collection of Python exercises exploring sequences, indexing, mutability, iteration, and structured data.
+**Exercises on Python's core sequence types: indexing, slicing, mutability, sorting, nested data and unpacking. Includes a jukebox menu and a data-cleaning mini-project.**
 
-## What This Repository Covers
+![Python](https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white) ![Learning repository](https://img.shields.io/badge/type-learning%20exercises-lightgrey)
 
-- Creating and modifying lists
-- Working with immutable tuples
-- Indexing and slicing
-- Sorting and combining sequences
-- Nested lists and tuples
-- Unpacking and enumeration
-- Iterating through structured data
-- Small practice exercises involving menus and data cleaning
+## Contents
 
-## Getting Started
+| Topic | Scripts |
+|---|---|
+| Creating and slicing lists | `list_intro.py`, `list_intro2.py`, `list_concatenation.py`, `number_list.py` |
+| Mutable vs immutable | `mutable.py`, `immutable.py` |
+| Adding and removing items | `buy_computer.py`, `advance_buy_computer.py`, `nospam.py`, `nospam_gen.py`, `spam.py` |
+| Safe removal while iterating | `go_backwards.py`, `go_backwards2.py`, `outliers.py`, `data_cleaning_project.py`, `testing_our_project.py` |
+| Sorting | `sort1.py`, `sorting.py`, `sortingnames.py` (case-insensitive sort) |
+| Joining and splitting text | `joining_things.py`, `splitting_things.py`, `mini_challenge.py` |
+| Tuples and unpacking | `tuples_intro.py`, `tuples_intro2.py`, `unpacking.py`, `unpacking_tuples2.py`, `enumerate_example.py`, `enumerate_tuple_example.py` |
+| Nested data structures | `nested_data.py`, `nested_data1.py`, `nested_tuples.py`, `demo.py`, `mayhem.py` |
+| **Mini-project** | `jukebox_menu.py`: an interactive menu that browses albums and songs stored in nested lists and tuples |
 
-**Requirement:** Python 3.
-
-Clone the repository and run an exercise directly:
+## Run
 
 ```bash
-python list_intro.py
-python tuples_intro.py
-python nested_data.py
+git clone https://github.com/Slimjoey56/List-and-Tuples-Python-.git
+cd List-and-Tuples-Python-
+python jukebox_menu.py
 ```
 
-Some files have spaces in their names. Use quotation marks around those paths when running them.
+## Learning path
 
-## Suggested Learning Path
-
-1. Begin with `list_intro.py` and `tuples_intro.py`.
-2. Explore mutability with `mutable.py` and `immutable.py`.
-3. Practise nested data and unpacking.
-4. Review the sorting and enumeration examples.
-5. Work through the small projects and data-cleaning exercises.
-
-## Scope
-
-This repository documents Python practice exercises, not a reusable software package. Each script can be reviewed independently.
+[Fundamentals](https://github.com/Slimjoey56/Python-Fundamentals-) → [Control Flow](https://github.com/Slimjoey56/Python-Control-Flow) → **Lists and Tuples**
 
 ## Author
 
-Jehosaphat Brobbey Impiani  
-[GitHub](https://github.com/Slimjoey56)
+**Jehosaphat Brobbey Impiani**
+[GitHub](https://github.com/Slimjoey56) · [LinkedIn](https://www.linkedin.com/in/jehosaphat-brobbey-impiani-9797b8252/)
