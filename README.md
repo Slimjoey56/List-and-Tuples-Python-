@@ -22,14 +22,14 @@
 ## Run
 
 ```bash
-git clone https://github.com/Slimjoey56/List-and-Tuples-Python-.git
-cd List-and-Tuples-Python-
+git clone https://github.com/Slimjoey56/python-lists-and-tuples.git
+cd python-lists-and-tuples
 python jukebox_menu.py
 ```
 
 ## Learning path
 
-[Fundamentals](https://github.com/Slimjoey56/Python-Fundamentals-) → [Control Flow](https://github.com/Slimjoey56/Python-Control-Flow) → **Lists and Tuples**
+[Fundamentals](https://github.com/Slimjoey56/python-fundamentals) → [Control Flow](https://github.com/Slimjoey56/Python-Control-Flow) → **Lists and Tuples**
 
 ## Author
 
